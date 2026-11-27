@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "standalone-annotator"
+description = "Keypoint Studio Research Preview for desktop keypoint annotation and two-model evaluation"
+readme = "README.md"
+license = { text = "MIT" }
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dynamic = ["dependencies", "version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "numpy>=1.24"]
+transformers = ["torch>=2.6", "transformers>=4.57", "safetensors>=0.4"]
+
+[project.scripts]
+standalone-annotator = "annotator.cli:main"
+annotator-studio = "annotator.launcher:main"
+
+[tool.setuptools]
+packages = ["annotator"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+version = {attr = "annotator.__version__"}

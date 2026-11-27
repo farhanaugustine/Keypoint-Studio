@@ -1,0 +1,13 @@
+{
+  "kind": "qwarf.annotator.project",
+  "schema_version": 1,
+  "name": "example-mice-topview",
+  "image_dir": "frames",
+  "label_dir": "labels",
+  "keypoint_names": ["nose", "left_ear", "right_ear", "tail_base"],
+  "classes": { "0": "mouse" },
+  "max_animals": 2,
+  "recursive": false,
+  "instructions": "Top-down C57BL/6 mice. nose = tip of the snout; left_ear and right_ear = outer tip of each pinna (anatomical left/right); tail_base = junction of body and tail. Occluded but inferable: visibility 1 with an estimated point; not visible and not inferable: visibility 0 with null coordinates.",
+  "model": {}
+}

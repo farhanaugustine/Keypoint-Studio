@@ -1,0 +1,3 @@
+# Optional minimal install for the original keypoint-only gui command.
+# Does not support the two-tab studio.
+Pillow>=9.2

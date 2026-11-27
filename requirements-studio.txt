@@ -1,0 +1,2 @@
+# Backward-compatible alias. The complete desktop dependencies now live here:
+-r requirements.txt

@@ -1,0 +1,5 @@
+# Desktop app dependencies. Also consumed by pyproject.toml for pip install -e .
+# Tk comes from the Python/Conda installation, not pip.
+# Model weights, llama.cpp, and heavy inference runtimes are installed separately.
+Pillow>=9.2
+huggingface-hub>=0.24

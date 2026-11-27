@@ -1,0 +1,23 @@
+{
+  "kind": "qwarf.annotator.project",
+  "schema_version": 1,
+  "name": "example-dog-gait",
+  "image_dir": "frames",
+  "label_dir": "labels",
+  "keypoint_names": [
+    "nose",
+    "left_ear",
+    "right_ear",
+    "withers",
+    "tail_base",
+    "front_left_paw",
+    "front_right_paw",
+    "back_left_paw",
+    "back_right_paw"
+  ],
+  "classes": { "0": "dog" },
+  "max_animals": 2,
+  "recursive": false,
+  "instructions": "Annotate each dog using the animal's own anatomical left and right. nose = tip of snout; left_ear/right_ear = base of each ear; withers = ridge between shoulder blades; tail_base = where tail joins rump; paws = center of each visible paw pad. Use visibility 1 for occluded estimates and 0 with null coordinates when unseen.",
+  "model": {}
+}

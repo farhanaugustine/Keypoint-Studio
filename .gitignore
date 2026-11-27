@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.studio/
+*.pending
+.venv/
+build/
+dist/
+*.egg-info/
+qwarf-annotation/
+.qwarf-work/
+*.labels/
+.env
+*.gguf
+*.safetensors
+model.safetensors.index.json
