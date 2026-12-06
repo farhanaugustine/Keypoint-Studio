@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "standalone-annotator"
 description = "Keypoint Studio Research Preview for desktop keypoint annotation and two-model evaluation"
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dynamic = ["dependencies", "version"]
