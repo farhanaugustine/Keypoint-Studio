@@ -1,3 +1,20 @@
+# IntegraPose-B Parameters to use for this prompt:
+- Window Length: 3
+- Overlap: 0.5
+- Sample FPS: 5
+- Reasoning Budget: 1024
+- Reasoning Effort: Auto (from budget)
+- Context Window (KV): 25600
+- Max Output Tokens: 2048
+- Image Min Tokens (-1 = Auto): -1
+- Image Max Token (0 = native): 0
+- Show Target ROI Ring on Full Frame: On
+- Show Target ROI Ring on Zoom Crop: On
+
+--------------------------------------------
+# Prompt for using in IntegraPose-B:
+--------------------------------------------
+
 # Hierarchical 3-Track Home-Cage Behavior Ethogram
 # Dorsal (top-down) view. Score `posture` (exclusive), `action` (multi), and `modifier` (multi) INDEPENDENTLY on every frame.
 # Stationary does NOT mean motionless. Head, neck, forebody, and limb movements may occur without whole-body translation.
@@ -76,3 +93,5 @@
 - Maintain sustained behaviors between characteristic movements when continuity is evident, EXCEPT `port_sniffing` — never bridge `port_sniffing` across even a brief withdrawal where the nose leaves the port opening.
 - Split distinct `port_sniffing` visits whenever the nose withdraws to sniff around the port (`sniffing`) and then re-enters.
 - Do not propagate labels across unresolved intervals.
+
+
